@@ -1,0 +1,13 @@
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\config\AppConfig.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\controller\FacultadController.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\dto\ApiResponse.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\dto\FacultadDTO.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\exception\GlobalExceptionHandler.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\exception\ResourceNotFoundException.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\FacultadesApplication.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\model\entity\Facultad.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\model\entity\ProgramaAcademico.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\repository\FacultadRepository.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\repository\ProgramaAcademicoRepository.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\service\FacultadService.java
+C:\Users\sstev\Downloads\facultades-backend\facultades-backend\src\main\java\com\tugrupo\facultades\service\impl\FacultadServiceImpl.java
